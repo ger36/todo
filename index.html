@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gergo Peto">
+    <meta name="desciption" content="Todo">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>   
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <title>To-do</title>
+</head>
+<body>
+    <section id="projectView" class="view">
+        <header id="top">
+            <h1 id="title">To-do</h1>
+            <div class="logo" role="button"></div>
+        </header>
+        <section class="importance">
+            <div class="importance-block-1">
+                <h1 class="priority">Important!</h1>  
+            </div>          
+            <div class="importance-block-2">
+                <h1 class="priority">Needs to be done</h1>
+                
+            </div>
+            <div class="importance-block-3">
+                <h1 class="priority">Nice to be done</h1>
+                
+            </div>
+            <div class="importance-block-4">
+                <input type="text" id="tasks" placeholder="put your tasks here" style="width: 80%" autocomplete="off" enterkeyhint="done">
+            </div>
+        </section>
+        <div class="mini-tasks">
+            <div class="importance-tasks importance-1">
+                <form class="mobile-task-form mobile-task-form-1">
+                    <input type="text" class="task task-1" style="width: 80%" placeholder="tasks" enterkeyhint="done" autocomplete="off">
+                </form>
+            </div>
+            <div class="importance-tasks importance-2">
+                <form class="mobile-task-form mobile-task-form-2">
+                    <input type="text" class="task task-2" style="width: 80%" placeholder="tasks" enterkeyhint="done" autocomplete="off">
+                </form>
+            </div>
+            <div class="importance-tasks importance-3">
+                <form class="mobile-task-form mobile-task-form-3">
+                    <input type="text" class="task task-3" style="width: 80%" placeholder="tasks" enterkeyhint="done" autocomplete="off">
+                </form>
+            </div>
+        </div>
+        <div class="work-area">
+            <div class="work1" draggable="true">
+
+            </div>
+            <div class="work2" draggable="true">
+
+            </div>
+            <div class="work3" draggable="true">
+
+            </div>
+            <div class="work4" draggable="true">
+            
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </section>
+</body>
+</html>

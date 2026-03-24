@@ -1,0 +1,196 @@
+:root {
+    --title-font: "Averia Gruesa Libre", sans-serif;
+    --tasks-font: "Lato", sans-serif;
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    height: 100%;
+}
+body {
+    background-color: #eae9e8;
+    background-size: cover;
+}
+#top {
+    background-color: #B4DFE5;
+    display: flex;
+    justify-content: center;
+    height: 5rem;
+    position: relative;
+}
+#title {
+    color: #303c6c;
+    font-size: 4rem;
+    font-family: var(--title-font);
+}
+.logo {
+    height: 5rem;
+    width: 5rem;
+    background-image: url(GPLog.jpg);
+    background-size: contain;
+    position: absolute;
+    left: 5rem;
+    cursor: pointer;
+}
+#plus {
+    position: absolute;
+    right: 10rem;
+    top: -0.3rem;
+    font-size: 5rem;
+}
+
+.importance {
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+}
+
+.importance div {
+    padding: 0.5rem;
+    font-family: var(--title-font);
+}
+.importance-block-1 {
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    background-color: #ee4c7c;
+    height: auto;
+}
+.importance-block-2 {
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    height: auto;
+    background-color: #E3AFBC;
+}
+.importance-block-3 {
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    height: auto;
+    background-color: #EEE2DC;
+}
+.importance-block-4 {
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    height: auto;
+    background-color: #E3E2DF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.importance-block-4 input {
+  font-family: var(--tasks-font);
+}
+
+.importance-tasks {
+    display: none;
+    
+}
+.priority {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#tasks {
+    width: 80%;
+    height: 80%;
+    border-radius: 10px;
+    font-size: 1.2rem;
+}
+.newtask {
+    height: auto;
+    width: 100%;
+    background-color: #E3E2DF;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    cursor: move;
+
+}
+.work-area {
+    display: flex;
+    flex-direction: row;
+    height: auto;
+    width: 100%;
+}
+.work1 {
+    width: 100%;
+    height: 83vh;
+}
+.work2 {
+    width: 100%;
+    height: 83vh;
+}
+.work3 {
+    width: 100%;
+    height: 83vh;
+}
+.work4 {
+    width: 100%;
+    height: 0;
+    background-color: #E3E2DF;
+}
+.mini-tasks {
+    display: none;
+}
+.newtask {
+    font-family: var(--tasks-font);
+}
+@media (max-width: 800px) {
+    * {
+        font-size: 1rem;
+    }
+    .newtask {
+        font-size: 1rem;
+    }
+    #tasks::placeholder {
+        font-size: 1rem;
+    }
+    .importance-block-4 {
+        display: none;
+    }
+    .mini-tasks {
+        display: flex;
+        justify-content: space-between;
+        height: auto;
+        background-color: rgb(200, 233, 222);
+    }
+    .importance-tasks {
+        display: flex;
+        justify-content: center;
+        margin: 0.3rem;
+    
+    }
+    .importance-tasks input {
+        padding: 0.5rem;
+        font-family: var(--tasks-font);
+        width: 80%;
+        height: 80%;
+        border-radius: 10px;
+        font-size: 1rem;
+    }
+    
+    .work4 {
+        display: none;
+    }
+}
+@media (max-width: 500px) {
+    #top {
+        justify-content: flex-end;
+    }
+    #title {
+        margin-right: 3rem;
+    }
+    .logo {
+        left: 1rem;
+    }
+    
+}
